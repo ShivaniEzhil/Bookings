@@ -54,3 +54,7 @@ div{
 .deleteBtn:hover, .editBtn:hover {
     background-color: darkred;
 }
+
+ul{
+    list-style: none;
+}

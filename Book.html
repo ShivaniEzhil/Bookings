@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Bus Booking</title>
+        <link rel="stylesheet" href="Booking.css">
+    </head>
+    <body>
+        <div>
+            <h1>Bus Booking</h1>
+            <p>Welcome to the bus Booking Page!</p>
+            <lable>Filter:</lable>
+            <select id="filterCar">
+                <option value="All">All</option>
+                <option value="Car 1">Car 1</option>
+                <option value="Car 2">Car 2</option>
+                <option value="Car 3">Car 3</option>
+                <option value="Car 4">Car 4</option>
+            </select>
+            <hr>
+        </div>
+
+            <form class="form-container">
+                <label for="username">Name:</label>
+                <input type="text" id ="username">
+                <br><br>
+                <label for="email">Email:</label>
+                <input type="email" id="email">
+                <br><br>
+                <label for="phone">Phone:</label>
+                <input type="tel" id="phone">
+                <br><br>
+                <label>Car Type:</label>
+                <select id="carType">
+                    <option value="Car 1">Car 1</option>
+                    <option value="Car 2">Car 2</option>
+                    <option value="Car 3">Car 3</option>
+                    <option value="Car 4">Car 4</option>
+                </select>
+                <br><br>
+                <button type="button" id="busBooking">Book</button>
+                <br><br>
+                <ul id="ulBooking"></ul>
+            </form>
+        <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+        <script src="Booking.js"></script>
+    </body>
+</html>

@@ -1,0 +1,56 @@
+*{
+    font-family: Arial, sans-serif;
+}
+
+div{
+    text-align: center;
+}
+
+.form-container{
+    margin: 40px;
+    padding: 10px;
+    text-align: center;
+    background-color: rgb(252, 203, 230);
+    border-radius: 50px;
+    border: 2px dotted black;
+}
+
+.form-container input,
+.form-container select {
+    width: 50%;
+    padding: 12px;
+    margin-bottom: 15px;
+    box-sizing: border-box;
+    border: 1px solid black;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+#busBooking{
+    padding: 10px;
+    width: 15%;
+    background-color: powderblue;
+    color: black;
+    font-weight: bold;
+    border-radius: 20px;
+    border: 2px solid black;
+}
+
+#busBooking:hover{
+    background-color: blue;
+    color: white;
+}
+
+.deleteBtn, .editBtn {
+    background-color: brown;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin: 5px;
+    border: none;
+}
+
+.deleteBtn:hover, .editBtn:hover {
+    background-color: darkred;
+}
